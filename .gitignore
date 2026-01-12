@@ -1,0 +1,6 @@
+# Ignore dashboard and user pages
+frontend/src/components/Dashboard.tsx
+frontend/src/components/User.tsx
+
+# Ignore node modules
+node_modules/
